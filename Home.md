@@ -52,3 +52,100 @@ Thread 1 (Thread 0x7f6b5e8bef80 (LWP 32344)): EATS 50% of core
 
 
 ```
+log before loop:
+```
+ % ./barriers -f
+[2019-12-09T02:06:52] DEBUG: opening configuration "/home/sealion/.local/share/barrier/.barrier.conf"
+        /home/sealion/lapa/barrier/src/lib/barrier/ServerApp.cpp,226
+[2019-12-09T02:06:52] DEBUG: configuration read successfully
+        /home/sealion/lapa/barrier/src/lib/barrier/ServerApp.cpp,237
+[2019-12-09T02:06:52] DEBUG: XOpenDisplay(":0")
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsScreen.cpp,888
+[2019-12-09T02:06:52] DEBUG: xscreensaver window: 0x00000000
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsScreenSaver.cpp,350
+[2019-12-09T02:06:52] DEBUG: screen shape: 0,0 2560x1440 
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsScreen.cpp,122
+[2019-12-09T02:06:52] DEBUG: window is 0x01600004
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsScreen.cpp,123
+[2019-12-09T02:06:52] DEBUG: adopting new buffer
+        /home/sealion/lapa/barrier/src/lib/base/EventQueue.cpp,179
+[2019-12-09T02:06:52] DEBUG: opened display
+        /home/sealion/lapa/barrier/src/lib/barrier/Screen.cpp,49
+[2019-12-09T02:06:52] DEBUG: registered hotkey ScrollLock (id=ef14 mask=0000) as id=1
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsScreen.cpp,718
+[2019-12-09T02:06:52] NOTE: started server (IPv4), waiting for clients
+        /home/sealion/lapa/barrier/src/lib/barrier/ServerApp.cpp,558
+[2019-12-09T02:06:52] DEBUG: event queue is ready
+        /home/sealion/lapa/barrier/src/lib/base/EventQueue.cpp,117
+[2019-12-09T02:06:52] DEBUG: add pending events to buffer
+        /home/sealion/lapa/barrier/src/lib/base/EventQueue.cpp,119
+[2019-12-09T02:06:52] DEBUG: screen "skala" shape changed
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,1195
+[2019-12-09T02:06:52] DEBUG: Opening new socket: 401A40E0
+        /home/sealion/lapa/barrier/src/lib/net/TCPSocket.cpp,69
+[2019-12-09T02:06:52] NOTE: accepted client connection
+        /home/sealion/lapa/barrier/src/lib/server/ClientListener.cpp,152
+[2019-12-09T02:06:52] DEBUG: received client "win10-on160gb-nbdisk" info shape=0,0 2560x1440 at -1344,485
+        /home/sealion/lapa/barrier/src/lib/server/ClientProxy1_0.cpp,416
+[2019-12-09T02:06:52] NOTE: client "win10-on160gb-nbdisk" has connected
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,336
+[2019-12-09T02:06:57] INFO: switch from "skala" to "win10-on160gb-nbdisk" at 1005,1439
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,463
+[2019-12-09T02:06:57] INFO: leaving screen
+        /home/sealion/lapa/barrier/src/lib/barrier/Screen.cpp,131
+[2019-12-09T02:06:57] DEBUG: open clipboard 0
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,328
+[2019-12-09T02:06:57] DEBUG: ICCCM fill clipboard 0
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,508
+[2019-12-09T02:06:57] DEBUG:   available targets: TIMESTAMP (455), TARGETS (453), SAVE_TARGETS (449), MULTIPLE (446)
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,527
+[2019-12-09T02:06:57] DEBUG: added format 0 for target UTF8_STRING (311) (6 bytes)
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,570
+[2019-12-09T02:06:57] DEBUG: close clipboard 0
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,363
+[2019-12-09T02:06:57] INFO: screen "skala" updated clipboard 0
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,1543
+[2019-12-09T02:06:57] DEBUG: open clipboard 1
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,328
+[2019-12-09T02:06:57] DEBUG: ICCCM fill clipboard 1
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,508
+[2019-12-09T02:06:57] DEBUG:   available targets: text/plain (499), UTF8_STRING (311), STRING (31), TEXT (454), text/html (498)
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,527
+[2019-12-09T02:06:57] DEBUG: added format 1 for target text/html (498) (136 bytes)
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,570
+[2019-12-09T02:06:57] DEBUG: added format 0 for target UTF8_STRING (311) (28 bytes)
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,570
+[2019-12-09T02:06:57] DEBUG: close clipboard 1
+        /home/sealion/lapa/barrier/src/lib/platform/XWindowsClipboard.cpp,363
+[2019-12-09T02:06:57] INFO: screen "skala" updated clipboard 1
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,1543
+[2019-12-09T02:06:57] DEBUG: sending clipboard 0 to "win10-on160gb-nbdisk"
+        /home/sealion/lapa/barrier/src/lib/server/ClientProxy1_6.cpp,58
+[2019-12-09T02:06:57] DEBUG: sent clipboard size=18
+        /home/sealion/lapa/barrier/src/lib/barrier/StreamChunker.cpp,156
+[2019-12-09T02:06:57] DEBUG: sending clipboard 1 to "win10-on160gb-nbdisk"
+        /home/sealion/lapa/barrier/src/lib/server/ClientProxy1_6.cpp,58
+[2019-12-09T02:06:57] DEBUG: sent clipboard size=252
+        /home/sealion/lapa/barrier/src/lib/barrier/StreamChunker.cpp,156
+[2019-12-09T02:07:03] NOTE: client "win10-on160gb-nbdisk" has disconnected
+        /home/sealion/lapa/barrier/src/lib/server/ClientProxy1_0.cpp,213
+[2019-12-09T02:07:03] DEBUG: Closing socket: 401A40E0
+        /home/sealion/lapa/barrier/src/lib/net/TCPSocket.cpp,104
+[2019-12-09T02:07:03] INFO: jump from "win10-on160gb-nbdisk" to "skala" at 1280,720
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,2254
+[2019-12-09T02:07:03] INFO: entering screen
+        /home/sealion/lapa/barrier/src/lib/barrier/Screen.cpp,113
+[2019-12-09T02:07:07] DEBUG: Opening new socket: 401A40E0
+        /home/sealion/lapa/barrier/src/lib/net/TCPSocket.cpp,69
+[2019-12-09T02:07:07] NOTE: accepted client connection
+        /home/sealion/lapa/barrier/src/lib/server/ClientListener.cpp,152
+[2019-12-09T02:07:07] DEBUG: received client "win10-on160gb-nbdisk" info shape=0,0 2560x1440 at 11424,686
+        /home/sealion/lapa/barrier/src/lib/server/ClientProxy1_0.cpp,416
+[2019-12-09T02:07:07] NOTE: client "win10-on160gb-nbdisk" has connected
+        /home/sealion/lapa/barrier/src/lib/server/Server.cpp,336
+[2019-12-09T02:07:16] DEBUG: Opening new socket: 401D3EE0
+        /home/sealion/lapa/barrier/src/lib/net/TCPSocket.cpp,69
+[2019-12-09T02:07:19] NOTE: accepted client connection
+        /home/sealion/lapa/barrier/src/lib/server/ClientListener.cpp,152
+
+```
